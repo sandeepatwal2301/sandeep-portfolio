@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sandeep-portfolio/static/css/main.42135eff.css",
+    "main.js": "/sandeep-portfolio/static/js/main.d4d7e023.js",
+    "static/js/453.a7d99afe.chunk.js": "/sandeep-portfolio/static/js/453.a7d99afe.chunk.js",
+    "index.html": "/sandeep-portfolio/index.html",
+    "main.42135eff.css.map": "/sandeep-portfolio/static/css/main.42135eff.css.map",
+    "main.d4d7e023.js.map": "/sandeep-portfolio/static/js/main.d4d7e023.js.map",
+    "453.a7d99afe.chunk.js.map": "/sandeep-portfolio/static/js/453.a7d99afe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.42135eff.css",
+    "static/js/main.d4d7e023.js"
+  ]
+}
